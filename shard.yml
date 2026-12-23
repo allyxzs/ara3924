@@ -1,0 +1,10 @@
+name: ara3924
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Credit Card Guide — interactive guide to credit card with worked examples, common traps and frequently asked questions (ARA 3924, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3924:
+    main: src/main.cr
