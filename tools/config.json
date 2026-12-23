@@ -1,0 +1,33 @@
+{
+ "n": 3924,
+ "name": "Credit Card Guide",
+ "function": "interactive guide to credit card with worked examples, common traps and frequently asked questions",
+ "palette": "#f472b6",
+ "layout": "dial",
+ "port": 39240,
+ "defaults": [
+  1000.0,
+  3.0,
+  12.0,
+  10.0
+ ],
+ "result": [
+  1425.76,
+  425.76,
+  120.0,
+  1360.0
+ ],
+ "inputs": [
+  "Worked example amount",
+  "Monthly rate in the example (%)",
+  "Months in the example",
+  "Monthly fee in the example"
+ ],
+ "outputs": [
+  "Example final amount (compound)",
+  "Interest part of the example",
+  "Fees over the example",
+  "Simple-interest comparison"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"none\" stroke=\"#f472b6\" stroke-width=\"9\"/><circle cx=\"60\" cy=\"60\" r=\"24\" fill=\"none\" stroke=\"#f472b6\" stroke-width=\"6\" opacity=\".7\"/><circle cx=\"60\" cy=\"60\" r=\"10\" fill=\"#f472b6\"/></svg>"
+}
